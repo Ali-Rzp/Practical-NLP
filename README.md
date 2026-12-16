@@ -34,6 +34,27 @@ The second notebook introduces common ways to represent words and sentences as n
 
 The Word2Vec and FastText examples use a deliberately tiny toy corpus to demonstrate the APIs; their similarity results are not meaningful representations of language.
 
+## Session 03 — Machine Learning for Text Classification
+
+This session applies classical machine-learning algorithms to a multi-class text-classification task using the AG News dataset.
+
+Topics and workflow:
+
+- Dataset loading and exploratory data analysis
+- Text cleaning and preprocessing
+- TF-IDF feature extraction with unigrams and bigrams
+- Training six classifiers: Logistic Regression, Multinomial Naive Bayes, Linear SVM, Decision Tree, Random Forest, and XGBoost
+- Evaluation with Accuracy, Macro Precision, Macro Recall, Macro F1, and Weighted F1
+- Classification reports, confusion matrices, and model comparison plots
+- Measuring training and prediction time
+- Predicting categories for new news samples
+
+The notebook uses the full 120,000-example training split and keeps the original 7,600-example test split for final evaluation. All models use fixed baseline parameters; no hyperparameter tuning is performed.
+
+In the recorded run, Linear SVM achieved the highest Macro F1 (**0.9202**) and an Accuracy of **0.9204**. Results and execution times may vary with the environment.
+
+[Open the Session 03 notebook](Session-03/AG_News_Machine_Learning_Text_Classification.ipynb) · [Open Session 03 in Google Colab](https://colab.research.google.com/github/Ali-Rzp/Practical-NLP/blob/main/Session-03/AG_News_Machine_Learning_Text_Classification.ipynb)
+
 ## Getting started
 
 ### Option 1: Google Colab
@@ -68,7 +89,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-The notebook downloads the required NLTK data packages (such as Punkt, stopwords, and WordNet) when the relevant cells run. An internet connection is required for the initial downloads.
+The Session 01 notebook downloads the required NLTK data packages (such as Punkt, stopwords, and WordNet) when the relevant cells run. The Session 03 notebook loads AG News through Hugging Face Datasets, so an internet connection is required when the dataset is not already cached.
 
 ## Repository structure
 
@@ -78,6 +99,8 @@ Practical-NLP/
 │   └── NLP_Text_Processing_and_Analysis.ipynb
 ├── Session-02/
 │   └── NLP_Session_2_Embeddings_Very_Simple.ipynb
+├── Session-03/
+│   └── AG_News_Machine_Learning_Text_Classification.ipynb
 ├── README.md
 └── requirements.txt
 ```
@@ -85,5 +108,5 @@ Practical-NLP/
 ## Notes
 
 - Run the notebook cells in order because later sections reuse objects and resources created earlier.
-- The examples use English text and NLTK's English-language resources.
+- The examples use English text and English-language resources.
 - Preprocessing choices are task-dependent; removing punctuation or stop words is not always appropriate for every NLP application.
