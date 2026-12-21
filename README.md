@@ -55,6 +55,26 @@ In the recorded run, Linear SVM achieved the highest Macro F1 (**0.9202**) and a
 
 [Open the Session 03 notebook](Session-03/AG_News_Machine_Learning_Text_Classification.ipynb) · [Open Session 03 in Google Colab](https://colab.research.google.com/github/Ali-Rzp/Practical-NLP/blob/main/Session-03/AG_News_Machine_Learning_Text_Classification.ipynb)
 
+## Session 05 — Sequential Models for NLP
+
+This session introduces recurrent neural networks for sequence modeling and compares four architectures on the AG News text-classification task.
+
+Topics and workflow:
+
+- Sequence modeling and the role of word order
+- Text vectorization and embedding layers
+- SimpleRNN, LSTM, GRU, and Bidirectional LSTM
+- Training and validation curves
+- Evaluation with Accuracy, Macro Precision, Macro Recall, and Macro F1
+- Confusion matrix and classification report
+- Comparison of predictive performance and training time
+
+All four models use the same data split and input representation. The original test split is reserved for final evaluation. The notebook uses fixed baseline settings and does not perform hyperparameter tuning.
+
+[Open the Session 05 notebook](Session-05/Sequential_Models_RNN_LSTM_GRU_BiLSTM.ipynb) · [Open Session 05 in Google Colab](https://colab.research.google.com/github/Ali-Rzp/Practical-NLP/blob/main/Session-05/Sequential_Models_RNN_LSTM_GRU_BiLSTM.ipynb)
+
+Training four recurrent models on the full AG News training set may take a while, especially without GPU acceleration. The notebook allows the epoch count to be reduced for a shorter demonstration.
+
 ## Getting started
 
 ### Option 1: Google Colab
@@ -89,7 +109,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-The Session 01 notebook downloads the required NLTK data packages (such as Punkt, stopwords, and WordNet) when the relevant cells run. The Session 03 notebook loads AG News through Hugging Face Datasets, so an internet connection is required when the dataset is not already cached.
+The Session 01 notebook downloads the required NLTK data packages (such as Punkt, stopwords, and WordNet) when the relevant cells run. The Session 03 and Session 05 notebooks load AG News through Hugging Face Datasets, so an internet connection is required when the dataset is not already cached.
 
 ## Repository structure
 
@@ -101,6 +121,8 @@ Practical-NLP/
 │   └── NLP_Session_2_Embeddings_Very_Simple.ipynb
 ├── Session-03/
 │   └── AG_News_Machine_Learning_Text_Classification.ipynb
+├── Session-05/
+│   └── Sequential_Models_RNN_LSTM_GRU_BiLSTM.ipynb
 ├── README.md
 └── requirements.txt
 ```
