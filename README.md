@@ -57,23 +57,27 @@ In the recorded run, Linear SVM achieved the highest Macro F1 (**0.9202**) and a
 
 ## Session 04 — Recurrent Neural Networks for Text Classification
 
-This session extends the original Fake News Detection Dataset 2 experiment and compares SimpleRNN, LSTM, GRU, and BiLSTM using the same dataset and preprocessing workflow.
+This session compares four recurrent architectures on the Fake News Detection Dataset 2:
 
-Topics and workflow:
+- SimpleRNN
+- LSTM
+- GRU
+- Bidirectional LSTM (BiLSTM)
 
-- Sequence modeling and the role of word order
-- Text preprocessing, tokenization, and embedding layers
-- SimpleRNN, LSTM, GRU, and Bidirectional LSTM
-- Training and validation curves
-- Evaluation with Accuracy, Macro Precision, Macro Recall, and Macro F1
-- Confusion matrix and classification report
-- Comparison of predictive performance and training time
+The notebook covers text preprocessing, tokenization and padding, embedding layers, training and validation curves, model comparison, training time, classification reports, and confusion matrices.
 
-All four models use the same Fake News dataset, data split, and input representation. The original test split is reserved for final evaluation. Validation F1 is used for model selection. The notebook uses fixed baseline settings and does not perform hyperparameter tuning.
+All four models use the same dataset and preprocessing workflow. A validation split is created from the training file, while the supplied test file is kept separate for final evaluation. The models use fixed baseline settings; no hyperparameter tuning is performed.
 
 [Open the Session 04 notebook](Session-04/Fake_News_RNN_LSTM_GRU_BiLSTM_Comparison.ipynb) · [Open Session 04 in Google Colab](https://colab.research.google.com/github/Ali-Rzp/Practical-NLP/blob/main/Session-04/Fake_News_RNN_LSTM_GRU_BiLSTM_Comparison.ipynb)
 
-Training four recurrent models on the full AG News training set may take a while, especially without GPU acceleration. The notebook allows the epoch count to be reduced for a shorter demonstration.
+### Session 04 dataset setup
+
+The notebook expects these two files:
+
+- `data/dataset_2_fake_news_detection/train.csv`
+- `data/dataset_2_fake_news_detection/test.csv`
+
+The CSV files are not included in this repository yet. Download or copy the original Dataset 2 files into that folder, keeping their original names and semicolon delimiter. Do not commit the dataset if you do not have permission to redistribute it.
 
 ## Getting started
 
@@ -82,6 +86,7 @@ Training four recurrent models on the full AG News training set may take a while
 1. Choose a session notebook from the sections above.
 2. Open it in this repository or use its Google Colab link.
 3. Run the cells from top to bottom.
+4. For Session 04, upload the two dataset CSV files to the expected folder in the Colab runtime before running the data-loading cell.
 
 ### Option 2: Run locally
 
@@ -97,7 +102,7 @@ Activate the environment, then install dependencies:
 
 **Windows PowerShell**
 ```powershell
-.venv\Scripts\Activate.ps1
+.venv\\Scripts\\Activate.ps1
 pip install -r requirements.txt
 jupyter notebook
 ```
@@ -109,7 +114,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-The Session 01 notebook downloads the required NLTK data packages (such as Punkt, stopwords, and WordNet) when the relevant cells run. The Session 03 notebook loads AG News through Hugging Face Datasets. The Session 04 notebook expects the original Fake News Dataset 2 CSV files under `data/dataset_2_fake_news_detection/`.
+The Session 01 notebook downloads the required NLTK data packages (such as Punkt, stopwords, and WordNet) when the relevant cells run. The Session 03 notebook loads AG News through Hugging Face Datasets, so an internet connection is required when the dataset is not already cached. The Session 04 notebook uses the local Fake News CSV files described above.
 
 ## Repository structure
 
@@ -121,8 +126,12 @@ Practical-NLP/
 │   └── NLP_Session_2_Embeddings_Very_Simple.ipynb
 ├── Session-03/
 │   └── AG_News_Machine_Learning_Text_Classification.ipynb
-├── Session-05/
-│   └── Sequential_Models_RNN_LSTM_GRU_BiLSTM.ipynb
+├── Session-04/
+│   └── Fake_News_RNN_LSTM_GRU_BiLSTM_Comparison.ipynb
+├── data/
+│   └── dataset_2_fake_news_detection/
+│       ├── train.csv
+│       └── test.csv
 ├── README.md
 └── requirements.txt
 ```
