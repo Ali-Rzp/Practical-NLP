@@ -55,6 +55,14 @@ In the recorded run, Linear SVM achieved the highest Macro F1 (**0.9202**) and a
 
 [Open the Session 03 notebook](Session-03/AG_News_Machine_Learning_Text_Classification.ipynb) · [Open Session 03 in Google Colab](https://colab.research.google.com/github/Ali-Rzp/Practical-NLP/blob/main/Session-03/AG_News_Machine_Learning_Text_Classification.ipynb)
 
+## Sessions 04–05 — Binary Text Classification
+
+The upcoming practical session uses a binary text-classification dataset with separate training and test CSV files. The dataset contains 5,072 training samples and 1,260 test samples, with `text` and `label` columns. The CSV delimiter is a semicolon (`;`).
+
+[Open the Sessions 04–05 dataset folder](session-04-05/README.md)
+
+The notebook and Google Colab link will be added when the notebook is available.
+
 ## Getting started
 
 ### Option 1: Google Colab
