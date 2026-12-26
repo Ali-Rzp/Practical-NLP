@@ -1,6 +1,6 @@
 # Sessions 04–05 — Binary Text Classification
 
-This folder contains the dataset files for the upcoming practical notebook on binary text classification.
+This folder is prepared for the dataset files used by the upcoming practical notebook on binary text classification. The CSV files are not uploaded yet; they will be added after the repository file-transfer step is available.
 
 ## Dataset files
 
